@@ -1,0 +1,21 @@
+{
+  "name": "planet-craft-bedrock",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/run-tests.mjs",
+    "benchmark": "node tools/benchmark-generation.mjs",
+    "check": "tsc --noEmit && node tools/run-tests.mjs && node tools/build.mjs && node tools/validate-addon.mjs"
+  },
+  "devDependencies": {
+    "@minecraft/server": "2.9.0-beta.1.26.30-stable",
+    "@minecraft/vanilla-data": "1.26.33",
+    "@types/node": "^24.0.0",
+    "adm-zip": "^0.5.16",
+    "@types/adm-zip": "^0.5.7",
+    "esbuild-wasm": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

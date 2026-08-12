@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "planetcraft:space_skybox",
+      "materials": { "default": "planetcraft_skybox" },
+      "textures": { "default": "textures/entity/space_skybox" },
+      "geometry": { "default": "geometry.planetcraft.space_skybox" },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

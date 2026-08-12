@@ -1,0 +1,8 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "planetcraft_skybox:entity_emissive": {
+      "+states": ["DisableCulling", "DisableDepthWrite"]
+    }
+  }
+}

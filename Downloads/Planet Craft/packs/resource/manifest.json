@@ -1,0 +1,21 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Planet Craft Resources",
+    "description": "Cinematic deep-space sky, UI, and art for Planet Craft.",
+    "uuid": "38823979-f147-46a1-8875-84027d9e1b14",
+    "version": [1, 4, 0],
+    "min_engine_version": [1, 26, 30]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8bf80136-79ef-49bf-89f3-4a8c4f10effa",
+      "version": [1, 4, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["Planet Craft"],
+    "product_type": "addon"
+  }
+}

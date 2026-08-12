@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.planetcraft.space_skybox",
+        "texture_width": 1536,
+        "texture_height": 1024,
+        "visible_bounds_width": 700,
+        "visible_bounds_height": 700,
+        "visible_bounds_offset": [0, 0, 0]
+      },
+      "bones": [
+        {
+          "name": "sky",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-48, -48, -48],
+              "size": [96, 96, 96],
+              "uv": {
+                "east":  { "uv": [0, 0], "uv_size": [512, 512] },
+                "west":  { "uv": [512, 0], "uv_size": [512, 512] },
+                "up":    { "uv": [1024, 0], "uv_size": [512, 512] },
+                "down":  { "uv": [0, 512], "uv_size": [512, 512] },
+                "south": { "uv": [512, 512], "uv_size": [512, 512] },
+                "north": { "uv": [1024, 512], "uv_size": [512, 512] }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

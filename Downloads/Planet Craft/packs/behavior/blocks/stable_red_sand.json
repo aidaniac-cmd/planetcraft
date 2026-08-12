@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": { "identifier": "planetcraft:stable_red_sand", "menu_category": { "category": "construction" } },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": { "*": { "texture": "planetcraft_stable_red_sand", "render_method": "opaque", "face_dimming": true, "ambient_occlusion": true } },
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 0.5 },
+      "minecraft:destructible_by_explosion": { "explosion_resistance": 0.5 },
+      "minecraft:friction": 0.6,
+      "minecraft:map_color": "#A95821",
+      "minecraft:loot": "loot_tables/blocks/stable_red_sand.json"
+    }
+  }
+}

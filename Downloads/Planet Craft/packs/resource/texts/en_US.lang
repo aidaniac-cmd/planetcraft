@@ -1,0 +1,6 @@
+pack.name=Planet Craft Resources
+pack.description=Cinematic space resources for Planet Craft.
+item.planetcraft:star_map.name=§dStar Map
+dimension.planetcraft.space=Planet Space
+tile.planetcraft:stable_sand.name=Stable Sand
+tile.planetcraft:stable_red_sand.name=Stable Red Sand

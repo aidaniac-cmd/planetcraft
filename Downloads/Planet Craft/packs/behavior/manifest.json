@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Planet Craft Behavior",
+    "description": "Procedural biome planets, ore meteors, and structure worlds in a script-generated void dimension.",
+    "uuid": "c3be22e7-5890-4f76-8ee5-55d747894f83",
+    "version": [1, 4, 0],
+    "min_engine_version": [1, 26, 30]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "ffb9aeb4-61d8-4849-a76e-2dbd8c8bafeb",
+      "version": [1, 4, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "752c0a44-281f-4440-a556-a20bd4cc5e25",
+      "version": [1, 4, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "38823979-f147-46a1-8875-84027d9e1b14",
+      "version": [1, 4, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "beta"
+    }
+  ],
+  "metadata": {
+    "authors": ["Planet Craft"],
+    "product_type": "addon"
+  }
+}
